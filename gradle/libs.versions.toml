@@ -1,0 +1,35 @@
+[versions]
+agp = "9.5.3"
+kotlin = "2.5.0"
+compose = "1.13.0"
+glassUi = "0.1.1"
+coroutines = "1.11.0"
+serialization = "1.13.0"
+core = "1.19.1"
+lifecycle = "2.11.0"
+activity = "1.13.1"
+publish = "0.37.0"
+compileSdk = "37"
+compileSdkMinor = "2"
+targetSdk = "36"
+minSdk = "26"
+
+[libraries]
+glass-ui = { module = "com.solusikoding:glass-ui", version.ref = "glassUi" }
+coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "coroutines" }
+coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "coroutines" }
+coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "coroutines" }
+serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "serialization" }
+androidx-core = { module = "androidx.core:core-ktx", version.ref = "core" }
+androidx-lifecycle-process = { module = "androidx.lifecycle:lifecycle-process", version.ref = "lifecycle" }
+androidx-activity = { module = "androidx.activity:activity-compose", version.ref = "activity" }
+kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }
+
+[plugins]
+androidApplication = { id = "com.android.application", version.ref = "agp" }
+androidKmpLibrary = { id = "com.android.kotlin.multiplatform.library", version.ref = "agp" }
+kotlinMultiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+kotlinSerialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+composeMultiplatform = { id = "org.jetbrains.compose", version.ref = "compose" }
+composeCompiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+mavenPublish = { id = "com.vanniktech.maven.publish", version.ref = "publish" }
